@@ -14,10 +14,11 @@ This project proposes a prospective study of an AI model that classifies breast 
 ├── README.md
 ├── final_presentation.pdf          # Final presentation slide deck
 ├── main_notebook.ipynb             # Exploratory analysis of the training data
+├── redcap_survey_screenshot.png    # Screenshot of the clinician-facing side of the survey to complete.
 ├── data/
 │   └── cbis-ddsm/                  # CBIS-DDSM files used by the notebook
-└── survey/
-    ├── likert_survey.png           # Screenshot of the final Likert survey
+└── redcap_development/
+    ├── survey_design_screenshot.png # Screenshot of the questions in the REDCap administrator
     └── redcap_development/         # Screenshots of the REDCap survey build
 </pre>
 
