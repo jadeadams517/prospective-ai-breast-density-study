@@ -27,6 +27,12 @@ This project proposes a prospective study of an AI model that classifies breast 
 
 The CBIS-DDSM (Curated Breast Imaging Subset of the Digital Database for Screening Mammography) is a publicly available mammogram dataset. It is publicly available through The Cancer Imaging Archive (TCIA) - [Link here](https://www.cancerimagingarchive.net/collection/cbis-ddsm/). It includes BI-RADS breast density annotations along with lesion labels and pathology.
 
+## About breast density ratings
+
+Every screening mammogram is assessed for breast density on the 4-point BI-RADS scale, from a value of A (almost all fatty tissue) to D (extremely dense tissue). In the event the breast density is assessed a C or D rating, the patient is automatically escalated to further testing and a diagnostic mammogram. This is because dense breast tissue reduces the sensitivity of the exam to detect cancerous cells.
+
+More can be read about the BI-RADS breast density scale [here]([url](https://radiopaedia.org/articles/breast-density-classification?lang=us)).
+
 ## Team
 Emily Ding
 Jade Adams
