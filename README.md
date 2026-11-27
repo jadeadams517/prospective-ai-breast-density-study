@@ -5,7 +5,7 @@
 
 ## Overview
 
-This project proposes a prospective study of an AI model that classifies breast density on screening mammograms. The AI model would be trained on the public CBIS-DDSM dataset, then tested on MSK mammgorams and compared to clinician assessments. Clinician perceptions of the tool would be collected through a Likert-scale survey built in REDCap.
+This project proposes a prospective study of an AI model that classifies breast density on screening mammograms. The AI model would be trained on the public CBIS-DDSM dataset, then tested on mammograms and compared to clinician assessments. Clinician perceptions of the tool would be collected through a Likert-scale survey built in REDCap. This proposal is modeled for an academic medical center like Memorial Sloan Kettering Cancer Center.
 
 ## Repository Contents
 
@@ -19,7 +19,8 @@ This project proposes a prospective study of an AI model that classifies breast 
 │   └── cbis-ddsm/                  # CBIS-DDSM files used by the notebook
 └── redcap_development/
     ├── survey_design_screenshot.png # Screenshot of the questions in the REDCap administrator
-    └── redcap_development/         # Screenshots of the REDCap survey build
+    └── mycap_intro_page.png         # Screenshot of the intro page seen via a cellphone
+    └── mycap_questions_page.png         # Screenshots of the survey questions via cellphone
 </pre>
 
 ## Data Source
