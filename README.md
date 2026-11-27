@@ -9,15 +9,17 @@ This project proposes a prospective study of an AI model that classifies breast 
 
 ## Repository Contents
 
+<pre>
 .
 ├── README.md
 ├── final_presentation.pdf          # Final presentation slide deck
-├── main_notebook.ipynb     # Exploratory analysis of the training data
+├── main_notebook.ipynb             # Exploratory analysis of the training data
 ├── data/
-│   └── cbis-ddsm/                      # CBIS-DDSM files used by the notebook
-├── survey/
-│   ├── likert_survey.png               # Screenshot of the final Likert survey
-│   └── redcap_development.png          # Screenshots of the REDCap survey build
+│   └── cbis-ddsm/                  # CBIS-DDSM files used by the notebook
+└── survey/
+    ├── likert_survey.png           # Screenshot of the final Likert survey
+    └── redcap_development/         # Screenshots of the REDCap survey build
+</pre>
 
 ## Data Source
 
