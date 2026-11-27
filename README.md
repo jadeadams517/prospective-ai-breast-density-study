@@ -1,2 +1,29 @@
-# prospective-ai-breast-density-study
+# Prospective AI Breast Density Classification Study
+
+<img width="615" height="341" alt="Captura de pantalla 2026-11-27 a la(s) 5 30 16 p m" src="https://github.com/user-attachments/assets/ad12e205-ddfe-4dac-9cb2-c39a6aa4e867" />
+
+
+## Overview
+
 This project proposes a prospective study of an AI model that classifies breast density on screening mammograms. The AI model would be trained on the public CBIS-DDSM dataset, then tested on MSK mammgorams and compared to clinician assessments. Clinician perceptions of the tool would be collected through a Likert-scale survey built in REDCap.
+
+## Repository Contents
+
+.
+├── README.md
+├── final_presentation.pdf          # Final presentation slide deck
+├── main_notebook.ipynb     # Exploratory analysis of the training data
+├── data/
+│   └── cbis-ddsm/                      # CBIS-DDSM files used by the notebook
+├── survey/
+│   ├── likert_survey.png               # Screenshot of the final Likert survey
+│   └── redcap_development.png          # Screenshots of the REDCap survey build
+
+## Data Source
+
+The CBIS-DDSM (Curated Breast Imaging Subset of the Digital Database for Screening Mammography) is a publicly available mammogram dataset. It is publicly available through The Cancer Imaging Archive (TCIA) - [Link here](https://www.cancerimagingarchive.net/collection/cbis-ddsm/). It includes BI-RADS breast density annotations along with lesion labels and pathology.
+
+## Team
+Emily Ding
+Jade Adams
+Tamanno Maripova
